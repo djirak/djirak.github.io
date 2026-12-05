@@ -22,6 +22,10 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 ---
-I’m a scientist with a passion for robots and human-machine interaction. I earned my diploma and PhD from the University of Hamburg, where I first got involved in research as a student assistant in a variety of labs, including neuroscience. My dissertation focused on gesture recognition using the reservoir computing paradigm, exploring how machines can better understand our movements.
+## Biography
 
-Over time, I expanded my work to include postures, deep learning, and facial expression recognition, all with the goal of improving human-robot interaction. I’ve always been fascinated by how robots can communicate with us, and that curiosity continues to drive my research today.
+I’m Doreen Jirak, a senior researcher in the Department of Product Development at the University of Antwerp. I study human–robot interaction, with a focus on how robots can interpret human movements and expressions to communicate with people.
+
+I earned my diploma and PhD in informatics at the University of Hamburg. My doctoral research used echo state networks, a type of reservoir computing, to recognize dynamic gestures. I later worked as a postdoctoral researcher at the University of Hamburg and the Istituto Italiano di Tecnologia in Genoa. My research has since explored deep learning for gesture, posture, and facial expression recognition.
+
+Explore my [coding projects]({{ '/projects/#coding' | relative_url }}) or see my [CV]({{ '/cv/' | relative_url }}) for more about my research and experience.

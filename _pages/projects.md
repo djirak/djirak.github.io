@@ -2,14 +2,13 @@
 layout: page
 title: projects
 permalink: /projects/
-description: TBD
+description: Research projects and code for human–robot interaction, machine learning, and human–machine teaming.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [coding, work]
 horizontal: false
 ---
 
-<pages/projects.md 
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->
