@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "TBD",
+          description: "Research projects and code for human–robot interaction, machine learning, and human–machine teaming.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -422,16 +422,61 @@ ninja.data = [{
           description: "Implementation of 3D CNNs for human activity recognition at a workbench",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-2-project",
-          title: '2_project',
+            },},{id: "projects-ahoi-human-machine-teaming-survey",
+          title: 'AHOI Human–Machine Teaming Survey',
+          description: "Jupyter notebooks for analyzing survey responses on AI-supported decision-making in maritime operations.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ahoi-survey/";
+            },},{id: "projects-avalanche",
+          title: 'Avalanche',
+          description: "Tutorial notebooks on audio preprocessing and continual learning for environmental sound classification with Avalanche.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/avalanche/";
+            },},{id: "projects-compass-x",
+          title: 'Compass-X',
           description: "",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+              window.location.href = "/projects/compass-x/";
+            },},{id: "projects-gwr-pointing-gestures",
+          title: 'GWR Pointing Gestures',
+          description: "Research on how robots can learn to interpret pointing gestures to identify a person’s intended object.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
+              window.location.href = "/projects/gwr-pointing-gestures/";
+            },},{id: "projects-mare",
+          title: 'MARE',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mare/";
+            },},{id: "projects-personal-website",
+          title: 'Personal Website',
+          description: "The Jekyll and GitHub Pages source for this academic website, including the biography, research projects, publications, and CV.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/personal-website/";
+            },},{id: "projects-localizing-salient-body-motion",
+          title: 'Localizing Salient Body Motion',
+          description: "A convolutional neural network for locating salient body movements in scenes with multiple people. Developed in a master’s thesis I supervised at the University of Hamburg.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/salient-body-motion/";
+            },},{id: "projects-snapture",
+          title: 'Snapture',
+          description: "A neural network that combines spatial and temporal information for static and dynamic hand gesture recognition. Developed in a master’s thesis I supervised at the University of Hamburg.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/snapture/";
+            },},{id: "projects-trust-me-i-39-m-ai",
+          title: 'Trust Me, I&amp;#39;m AI',
+          description: "Figures, a Python script, a notebook, and bibliography for a review of human–machine interaction and teaming with explainable AI.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/trust-me/";
+            },},{id: "projects-vojext",
+          title: 'VOJEXT',
+          description: "An EU Horizon 2020 project exploring collaborative robotics for flexible manufacturing and construction.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vojext/";
+            },},{id: "projects-when-deep-is-not-enough",
+          title: 'When Deep Is Not Enough',
+          description: "Code for comparing shallow and continual learning models for environmental sound classification in robotics, developed with collaborators at the Istituto Italiano di Tecnologia.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/when-deep-is-not-enough/";
             },},{
         id: 'social-email',
         title: 'email',
